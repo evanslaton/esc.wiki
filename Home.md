@@ -1,4 +1,4 @@
-# Team <Esc>
+# Team -Esc-
 [Daniel Logerstedt](https://github.com/daniellogerstedt), [Pablo Rosales](https://github.com/Pablito14), [Jeff Borda](https://github.com/jeffborda) and [Evan Slaton](https://github.com/evanslaton)
 
 ## Problem Domain
